@@ -4,7 +4,7 @@ Real-time weather application for Algerian cities with a sleek, modern UI. Get a
 
 ![MeteoDZ Preview](./dist/assets/images/screenshot.png)
 
-## ✨ Features
+## ⚡️ Features
 
 - 🔍 **Search Weather** - Search for weather in 58 Algerian cities
 - 🌡️ **Current Weather** - Real-time temperature, humidity, wind speed, and precipitation
@@ -152,14 +152,7 @@ Contributions are welcome! Please follow these steps:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 👤 Author
-
-**Alaa Mekibes**
-
-- GitHub: [@alaa-mekibes](https://github.com/alaa-mekibes)
-- Twitter: [@mkbs_alaa](https://twitter.com/mkbs_alaa)
-
-## 🙏 Acknowledgments
+## 🔥 Acknowledgments
 
 - Weather data provided by [Open-Meteo](https://open-meteo.com/)
 - Icons and design inspiration from various weather apps
