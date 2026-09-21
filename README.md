@@ -16,7 +16,7 @@ Real-time weather application for Algerian cities with a sleek, modern UI. Get a
 
 ## 🚀 Demo
 
-**Live Demo:** [https://alaa-mekibes.github.io/meteoDZ](https://alaa-mekibes.github.io/meteoDZ)
+**Live Demo:** [https://skydz.netlify.app](https://skydz.netlify.app/)
 
 ## 🛠️ Technologies Used
 
